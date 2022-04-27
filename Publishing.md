@@ -25,4 +25,6 @@ Therefore, to release a new version of the current code on the `master` branch, 
 2. Select the `Utrust Payments` extension for Magento 2.
 3. Click on `Submit a New Version`.
 4. Input the new release version and proceed.
-5. Upload the new zip file for technical review and submit.
+5. Grab the zip from the GitHub release, unzip it, open folders `Utrust` and `Payment`, zip again (we need the root of the zip to have the composer.json file). 
+6. Submit this new zip for technical review and submit it.
+7. After review, it might take a few days, it should be automatically shown on the Marketplace.
