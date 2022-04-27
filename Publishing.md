@@ -1,6 +1,10 @@
-**Note: This section is only for UTRUST team members or external collaborators with permissions.**
+**Note: This section is only for Utrust team members or external collaborators with permissions.**
 
-Since we are not yet publishing our plugin directly into Magento marketplace, the publishing needs to be done manually. Therefore, to release a new version of the current code on the `master` branch, you'll need to follow these steps:
+We should aim to always publish the release in Magento Marketplace and GitHub repository. 
+
+## Publish on GitHub
+
+Therefore, to release a new version of the current code on the `master` branch, you'll need to follow these steps:
 1. Checkout from master to a branch with the version name (e.g.: `release-v0.1.3`)
 2. Update the version on `etc/module.xml` line 3
 3. Update the version on `composer.json` line 4
@@ -13,4 +17,12 @@ Since we are not yet publishing our plugin directly into Magento marketplace, th
     3. Copy the version changes from the `CHANGELOG.md`
     4. Upload the new `utrust-for-magento-2_v<version-number>.zip` to the attachments
     5. Click `Publish release`
-8. Optionally, send a message to the UTRUST Support team to communicate this new release to Merchants which use Magento.
+8. Optionally, send a message to the Utrust Support team to communicate this new release to Merchants which use Magento.
+
+## Publish on Magento marketplace
+
+1. Go to [Magento Developer](https://developer.magento.com/extensions/) and sign-in.
+2. Select the `Utrust Payments` extension for Magento 2.
+3. Click on `Submit a New Version`.
+4. Input the new release version and proceed.
+5. Upload the new zip file for technical review and submit.
